@@ -13,7 +13,7 @@
         android:theme="@style/Theme.Rima">
         <activity
             android:name=".createcustomer"
-            android:exported="false" />
+            android:exported="true" />
         <activity
             android:name=".MainActivity"
             android:exported="true">
